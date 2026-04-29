@@ -1,0 +1,92 @@
+export const mockSubmission = {
+  traineeName: 'Mock Trainee',
+  examId: 'exam-1',
+  examTitle: 'Exam #1',
+  elapsedSeconds: 142,
+  questions: [
+    {
+      questionId: 1,
+      questionText: 'Complete the recipe details for this drink.',
+      drinkCondition: 'Medium Mango Madness 50 sugar',
+      perBlankResults: [
+        {
+          blankIndex: 0,
+          prompt: 'How much mango puree',
+          category: 'Ingredient Amount',
+          traineeAnswer: '50',
+          correctAnswer: '50',
+          correct: true,
+        },
+        {
+          blankIndex: 1,
+          prompt: 'Milk powder scoops',
+          category: 'Ingredient Amount',
+          traineeAnswer: '2 scoops',
+          correctAnswer: '3 scoops',
+          correct: false,
+        },
+        {
+          blankIndex: 2,
+          prompt: 'How much hot water',
+          category: 'Ingredient Amount',
+          traineeAnswer: '50 ml',
+          correctAnswer: '50 ml',
+          correct: true,
+        },
+        {
+          blankIndex: 3,
+          prompt: 'How much Green tea until what line',
+          category: 'Tea Fill Level',
+          traineeAnswer: '250 ml',
+          correctAnswer: 'up to 250ml',
+          correct: false,
+        },
+      ],
+      subScore: '2/4',
+      finalCorrect: false,
+    },
+    {
+      questionId: 2,
+      questionText: 'Fill in the missing tea base, sweetness, and syrup amount.',
+      drinkCondition: 'Large Coconut 70 sugar',
+      perBlankResults: [
+        {
+          blankIndex: 0,
+          prompt: 'What tea base',
+          category: 'Tea Base',
+          traineeAnswer: 'Black Tea',
+          correctAnswer: 'Black Tea',
+          correct: true,
+        },
+        {
+          blankIndex: 1,
+          prompt: 'Sugar level',
+          category: 'Sweetness Level',
+          traineeAnswer: '3.4',
+          correctAnswer: '3.4',
+          correct: true,
+        },
+        {
+          blankIndex: 2,
+          prompt: 'How much coconut',
+          category: 'Ingredient Amount',
+          traineeAnswer: '40 ml',
+          correctAnswer: '45 ml',
+          correct: false,
+        },
+      ],
+      subScore: '2/3',
+      finalCorrect: false,
+    },
+  ],
+  weakAreas: [
+    {
+      category: 'Ingredient Amount',
+      missedCount: 2,
+    },
+    {
+      category: 'Tea Fill Level',
+      missedCount: 1,
+    },
+  ],
+};
